@@ -1,7 +1,8 @@
-As a customer
-I want be able to search for a product
-So that I could buy it later
+User Story : Search for a product
 
-> java
-class Apple {
-}
+_As a_ customer
+
+_I want_ be able to search for a product
+
+_So that_ I could buy it later
+

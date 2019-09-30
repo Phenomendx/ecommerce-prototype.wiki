@@ -20,3 +20,13 @@
 `So that I could buy it later`
 
 ***
+
+`User Story: Get list of orders`
+
+`As a customer`
+
+`I want be able to see what are my orders during a period of time`
+
+
+***
+

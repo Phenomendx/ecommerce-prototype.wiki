@@ -1,16 +1,20 @@
-User Story : Search for a product
+`User Story : Search for a product`
 
-_As a_ customer
+`As a customer`
 
-_I want_ be able to search for a product
+`I want be able to search for a product`
 
-_So that_ I could buy it later
+`So that I could buy it later`
 
 
-User Story: Add product to basket
+***
 
-_As a_ customer
 
-_I want_ be able to add a product to the basket
 
-_So that_ I could buy it later
+`User Story: Add product to basket`
+
+`As a customer`
+
+`I want be able to add a product to the basket`
+
+`So that I could buy it later`
